@@ -1,0 +1,6 @@
+{
+  "name": "AIvanta",
+  "description": "AIvanta AI Assistant - Your Life • Smarter • Faster • Better. Multi-modal AI companion with Chat, Voice, Specialized Agents, Image Studio, PDF AI, Code AI & AIvanta Custom Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
